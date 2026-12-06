@@ -1,0 +1,71 @@
+@keyframes intro-h1{
+    0%{
+        font-size: 1px;
+        opacity: 0;
+        transform: translateY(-10px);
+        color: blue;
+    }
+   
+    50%{
+        transform: translateY(0px);
+    }
+    75%{
+        
+        transform: translateY(-20px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
+h1{
+    animation: intro-h1 2s ;
+}
+header{
+    padding: 0.1em;
+    background-color: rgb(99, 151, 247);
+    width: 100%;
+    margin-bottom: -10px;
+    text-align: center;
+    font-size: 1.6em;
+    position: sticky;
+    z-index: 1000;
+
+    
+}
+
+body{
+    margin: 0;
+    justify-items: center;
+    background-image: url('img/fundo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: -10px;
+}
+
+li{
+    margin-bottom: 0.4em;
+}
+
+form{
+   margin: 1em;
+   max-width: 80xp;
+   
+}
+
+.corpo{
+    border: 1px solid rgb(99, 151, 247);
+    color: rgb(99, 151, 247);
+    margin-top: 10px;
+    background-color: black;
+    margin-left: 20px;
+    margin-right: 20px;
+    max-width: 900px;
+    
+}
+
+h2{
+    text-align: center;
+    font-size: 35px;
+}
+
