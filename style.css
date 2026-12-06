@@ -37,7 +37,7 @@ header{
 body{
     margin: 0;
     justify-items: center;
-    background-image: url('/testes/seja-um-informatico/img/fundo.jpg');
+    background-image: url('/img/fundo.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     margin-top: -10px;
