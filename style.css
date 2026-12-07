@@ -46,6 +46,13 @@ header{
     position: sticky;
     z-index: 1000;
 
+}
+
+footer{ 
+    
+    
+    
+    color: beige;
     
 }
 
@@ -80,6 +87,7 @@ strong{
     margin-left: 20px;
     margin-right: 20px;
     max-width: 900px;
+    margin-bottom: -20px;
     
 }
 
@@ -90,6 +98,22 @@ strong{
     background-color: rgba(0, 0, 0, 0.637);
     padding-left: 15px;
     padding-right: 15px;
+}
+img{
+    border: 0.1px dotted whitesmoke;
+    border-radius: 1em;
+    height: 30em;
+    max-width: 100%;
+    width: 800px;
+}
+
+.div-img{
+    text-align: center;
+}
+
+.p-black{
+    color: pink;
+    
 }
 
 
